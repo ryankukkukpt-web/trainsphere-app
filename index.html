@@ -4,54 +4,56 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TrainSphere: train anywhere, transform everything</title>
-  <meta name="description" content="TrainSphere is a fitness app for people who train and the trainers who coach them: 3,000+ illustrated exercises, workout plans, 870 recipes, food logging, progress tracking and messaging with your trainer.">
+  <meta name="description" content="Download TrainSphere for Android and create your account. Your workout plan, 3,000+ illustrated exercises, food logging, 870 recipes and your personal trainer in one app.">
   <meta name="theme-color" content="#0b0d0c">
-  <meta property="og:title" content="TrainSphere">
-  <meta property="og:description" content="Workouts, 3,000+ illustrated exercises, 870 recipes and your trainer, in one app.">
-  <meta property="og:image" content="img/logo.webp">
+  <meta property="og:title" content="TrainSphere: train anywhere, transform everything">
+  <meta property="og:description" content="Your plan, 3,000+ illustrated exercises, 870 recipes and your trainer, in one app.">
+  <meta property="og:image" content="img/gym/hero-team.webp">
   <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/icon-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,600..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="img/gym/hero-team.webp" imagesrcset="img/gym/hero-team-small.webp 800w, img/gym/hero-team.webp 1536w" imagesizes="100vw">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="./"><img src="img/icon-192.png" alt="" width="36" height="36">TRAINSPHERE</a>
+    <a class="brand" href="./"><img src="img/icon-192.png" alt="" width="38" height="38"><span>TRAIN<b>SPHERE</b></span></a>
     <nav class="nav" aria-label="Sections">
-      <a href="#train">Train</a>
-      <a href="#nutrition">Nutrition</a>
-      <a href="#trainers">For trainers</a>
+      <a href="#app">The app</a>
+      <a href="#download">Download</a>
+      <a href="#register">Register</a>
       <a href="#pricing">Pricing</a>
-      <a href="#install">Install</a>
     </nav>
     <a class="btn" href="#download">Get the app</a>
   </div>
 </header>
 
-<main>
+<main id="main">
   <section class="hero">
+    <div class="hero-photo">
+      <img src="img/gym/hero-team.webp" srcset="img/gym/hero-team-small.webp 800w, img/gym/hero-team.webp 1536w" sizes="100vw" alt="Two athletes in TrainSphere kit in a dark gym lit in lime green" width="1536" height="1024" fetchpriority="high">
+    </div>
     <div class="wrap">
-      <div>
+      <div class="copy">
         <p class="eyebrow">Train anywhere. Transform everything.</p>
-        <h1 style="margin-top:16px">Your training, food and trainer. <span>One app.</span></h1>
-        <p class="lead">TrainSphere builds you a plan, shows you every exercise on a clear illustrated card, logs your sets and meals, and keeps you in touch with your personal trainer.</p>
+        <h1>Your training, food and trainer. <em>One app.</em></h1>
+        <p class="lead">A plan built around you, every exercise on a clear illustrated card, your sets and meals logged, and your personal trainer one message away.</p>
         <div class="cta">
           <a class="btn big" href="#download">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
             Download for Android
           </a>
-          <a class="btn ghost big" href="#train">See what's inside</a>
+          <a class="btn ghost big" href="#register">How to register</a>
         </div>
         <p class="fine">Free to download. <strong>Android 7.0 or newer.</strong> Coming to Google Play.</p>
-      </div>
-      <div class="hero-phones">
-        <div class="phone back"><img src="img/screen-train.webp" alt="" loading="lazy" width="540" height="1170"></div>
-        <div class="phone front"><img src="img/screen-today.webp" alt="The Today screen: a greeting, the week, a Build my plan card, streak, food logging and recovery check-in" width="540" height="1170"></div>
       </div>
     </div>
   </section>
@@ -59,213 +61,124 @@
   <section class="numbers" aria-label="TrainSphere in numbers">
     <div class="wrap">
       <ul>
-        <li><b>3,000+</b><span>exercises, each with instructions</span></li>
+        <li><b>3,000+</b><span>exercises with step-by-step cues</span></li>
         <li><b>2,900+</b><span>illustrated exercise cards</span></li>
         <li><b>870</b><span>recipes with full nutrition</span></li>
-        <li><b>1</b><span>place for you and your trainer</span></li>
+        <li><b>14 days</b><span>free trial for trainers</span></li>
       </ul>
     </div>
   </section>
 
-  <section class="block" id="train">
+  <section class="block" id="app">
     <div class="wrap feature">
-      <div class="copy">
-        <p class="eyebrow">Train</p>
-        <h2>A plan made for you, and every move shown clearly.</h2>
-        <p class="lead">Answer a few questions about your goals, the days you can train and any injuries, and TrainSphere builds your routine.</p>
+      <div class="copy reveal">
+        <p class="eyebrow">The app</p>
+        <h2>Everything you need to <em>train.</em></h2>
         <ul class="ticks">
-          <li>Strength, mobility, calisthenics, cardio, Pilates and yoga, from beginner to advanced</li>
-          <li>A logger that tracks each set, starts your rest timer and shows what you lifted last time</li>
-          <li>Rate how each session felt, Easy, OK or Hard, and see it in your history</li>
-          <li>Your week, streak and workout history at a glance</li>
+          <li><b>A plan made for you.</b> Your goal, your days, your injuries taken into account.</li>
+          <li><b>A workout logger</b> that tracks each set, starts your rest timer and shows what you lifted last time.</li>
+          <li><b>Food and recipes.</b> Log meals, including South African staples, and choose from 870 recipes.</li>
+          <li><b>Progress</b> in sessions, records, measurements and goals.</li>
+          <li><b>Your trainer</b> assigns workouts, follows your progress and messages you in the app.</li>
         </ul>
       </div>
-      <div class="pair">
-        <div class="phone"><img src="img/screen-train.webp" alt="The Train tab with Build my plan and the exercise library" loading="lazy" width="540" height="1170"></div>
-        <div class="phone"><img src="img/screen-progress.webp" alt="The Progress tab" loading="lazy" width="540" height="1170"></div>
+      <div class="pair reveal">
+        <div class="phone"><img src="img/screen-today.webp" alt="The Today screen: the week, Build my plan, streak, food and recovery" width="540" height="1170"></div>
+        <div class="phone"><img src="img/screen-train.webp" alt="The Train tab with the exercise library" loading="lazy" width="540" height="1170"></div>
+      </div>
+    </div>
+    <div class="wrap" style="margin-top:88px">
+      <div class="strip cards" tabindex="0" aria-label="Example exercise cards from the app">
+        <figure><img src="img/cards/bent-over-row.webp" alt="Barbell Bent-Over Row card with cues, mistakes, tempo and rest" loading="lazy" width="399" height="355"><figcaption>Barbell Bent-Over Row<small>Back · Barbell</small></figcaption></figure>
+        <figure><img src="img/cards/back-squat.webp" alt="Barbell Back Squat card" loading="lazy" width="510" height="346"><figcaption>Barbell Back Squat<small>Quads · Barbell</small></figcaption></figure>
+        <figure><img src="img/cards/hip-thrust.webp" alt="Barbell Hip Thrust card with the glutes highlighted" loading="lazy" width="530" height="440"><figcaption>Barbell Hip Thrust<small>Glutes · Barbell</small></figcaption></figure>
+        <figure><img src="img/cards/arnold-press.webp" alt="Dumbbell Arnold Press card with primary and secondary muscles" loading="lazy" width="402" height="528"><figcaption>Dumbbell Arnold Press<small>Shoulders · Dumbbell</small></figcaption></figure>
+        <figure><img src="img/cards/cable-fly.webp" alt="Half-Kneeling Cable Fly card" loading="lazy" width="720" height="474"><figcaption>Half-Kneeling Cable Fly<small>Chest · Cable</small></figcaption></figure>
+        <figure><img src="img/cards/farmer-carry.webp" alt="Kettlebell Farmer Carry card" loading="lazy" width="720" height="512"><figcaption>Kettlebell Farmer Carry<small>Grip · Kettlebell</small></figcaption></figure>
       </div>
     </div>
   </section>
 
-  <section class="block" style="padding-top:0">
+  <section class="block" id="download" style="padding-top:0">
     <div class="wrap">
-      <div class="strip-head">
-        <div>
-          <p class="eyebrow">Exercise cards</p>
-          <h2 style="margin-top:12px">See it before you do it.</h2>
-        </div>
-        <p class="lead" style="max-width:26em">Every card shows the movement, the muscles it works and the cues that keep you safe. Tap to zoom in on the details.</p>
-      </div>
-      <div class="strip cards" tabindex="0" aria-label="Example exercise cards">
-        <figure><img src="img/card-camel-pose.webp" alt="Camel Pose exercise card" loading="lazy"><figcaption>Camel Pose<small>Hatha yoga</small></figcaption></figure>
-        <figure><img src="img/card-front-lever.webp" alt="Front Lever Hold exercise card" loading="lazy"><figcaption>Front Lever Hold<small>Calisthenics, advanced</small></figcaption></figure>
-        <figure><img src="img/card-band-curl.webp" alt="Standing Resistance Band Curl exercise card" loading="lazy"><figcaption>Standing Band Curl<small>Biceps, resistance band</small></figcaption></figure>
-        <figure><img src="img/card-push-through.webp" alt="Push-Through Bar Standing Chest Expansion exercise card" loading="lazy"><figcaption>Push-Through Bar Chest Expansion<small>Pilates, Cadillac</small></figcaption></figure>
-        <figure><img src="img/card-sissy-squat.webp" alt="Cable-Supported Sissy Squat exercise card" loading="lazy"><figcaption>Cable-Supported Sissy Squat<small>Quadriceps, cable</small></figcaption></figure>
-        <figure><img src="img/card-revolved-triangle.webp" alt="Revolved Triangle Pose exercise card" loading="lazy"><figcaption>Revolved Triangle<small>Hatha yoga</small></figcaption></figure>
-        <figure><img src="img/card-parallel-bar-dips.webp" alt="Parallel Bar Dips exercise card" loading="lazy"><figcaption>Parallel Bar Dips<small>Calisthenics, intermediate</small></figcaption></figure>
-        <figure><img src="img/card-thread-the-needle.webp" alt="Thread the Needle exercise card" loading="lazy"><figcaption>Thread the Needle<small>Back mobility</small></figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="nutrition">
-    <div class="wrap feature flip">
-      <div class="copy">
-        <p class="eyebrow">Nutrition</p>
-        <h2>Eat for your goal without counting in your head.</h2>
-        <p class="lead">Log what you eat from a food list that includes South African staples, and see calories, protein, carbs and fat add up through the day.</p>
-        <ul class="ticks">
-          <li>870 recipes, from bobotie and bunny chow to shakshuka, poke and pho</li>
-          <li>Filter by breakfast, lunch, dinner, snacks and smoothies, or by high protein, vegetarian, vegan and budget</li>
-          <li>Nutrition per serving worked out for every recipe</li>
-          <li>Meal plans to keep the week on track</li>
-        </ul>
-      </div>
-      <div class="pair">
-        <div class="phone"><img src="img/screen-nutrition.webp" alt="The Nutrition tab" loading="lazy" width="540" height="1170"></div>
-        <div class="phone"><img src="img/screen-recipes.webp" alt="The recipe library" loading="lazy" width="540" height="1170"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" style="padding-top:0">
-    <div class="wrap">
-      <div class="strip" tabindex="0" aria-label="Example recipes">
-        <figure><img src="img/food-cape-malay-curry.webp" alt="Cape Malay chicken curry" loading="lazy"><figcaption>Cape Malay Chicken Curry<small>Dinner · High protein</small></figcaption></figure>
-        <figure><img src="img/food-shakshuka.webp" alt="Shakshuka with feta" loading="lazy"><figcaption>Shakshuka with Feta<small>Breakfast · Vegetarian</small></figcaption></figure>
-        <figure><img src="img/food-tom-yum.webp" alt="Tom yum soup with prawns" loading="lazy"><figcaption>Tom Yum with Prawns<small>Lunch · High protein</small></figcaption></figure>
-        <figure><img src="img/food-oyakodon.webp" alt="Oyakodon chicken and egg rice bowl" loading="lazy"><figcaption>Oyakodon<small>Dinner · High protein</small></figcaption></figure>
-        <figure><img src="img/food-ceviche.webp" alt="Peruvian ceviche" loading="lazy"><figcaption>Peruvian Ceviche<small>Lunch · Light</small></figcaption></figure>
-        <figure><img src="img/food-paella.webp" alt="Seafood paella" loading="lazy"><figcaption>Seafood Paella<small>Dinner · Mediterranean</small></figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="trainers">
-    <div class="wrap">
-      <div class="panel feature">
-        <div class="copy">
-          <p class="eyebrow">For personal trainers</p>
-          <h2>Run your clients from your phone, not a spreadsheet.</h2>
-          <p class="lead">Clients find you in the app and send a request. Once you accept, you build their workouts, follow their progress and message them, all in one place.</p>
-          <ul class="ticks">
-            <li>See who needs you today: missed sessions, quiet weeks and new requests</li>
-            <li>Assign workouts that appear on your client's phone</li>
-            <li>Follow their sessions, measurements and goals</li>
-            <li>Message clients without handing out your number</li>
-          </ul>
-          <div class="cta"><a class="btn" href="#download">Start a 14-day trainer trial</a></div>
-        </div>
-        <div class="pair">
-          <div class="phone"><img src="img/screen-trainer-today.webp" alt="The trainer's Today screen" loading="lazy" width="540" height="1170"></div>
-          <div class="phone"><img src="img/screen-trainer-clients.webp" alt="The trainer's Clients screen" loading="lazy" width="540" height="1170"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="pricing">
-    <div class="wrap">
-      <p class="eyebrow">Pricing</p>
-      <h2 style="margin-top:12px">One plan for each of you. Billed monthly.</h2>
-      <p class="lead" style="margin-top:16px">Prices in South African rand. Outside South Africa the app shows your price in your own currency.</p>
-      <div class="plans">
-        <article class="plan">
-          <h3>Client</h3>
-          <p class="price"><b>R100</b> / month</p>
-          <ul class="ticks">
-            <li>Your plan, the exercise library and the workout logger</li>
-            <li>Food logging, 870 recipes and meal plans</li>
-            <li>Progress, goals and your trainer in one place</li>
-          </ul>
-        </article>
-        <article class="plan">
-          <h3>Trainer</h3>
-          <p class="price"><b>R200</b> / month</p>
-          <ul class="ticks">
-            <li>Clients, requests and who needs you today</li>
-            <li>Assign workouts and follow progress</li>
-            <li>Message clients; 14-day free trial</li>
-          </ul>
-          <p class="fine">Featured placement in Find a Trainer: R100 / month extra.</p>
-        </article>
-        <article class="plan">
-          <h3>Studio</h3>
-          <p class="price"><b>R300</b> / month</p>
-          <ul class="ticks">
-            <li>Memberships, classes and bookings</li>
-            <li>Instructors and class credits</li>
-            <li>Waitlists that refill cancelled places</li>
-          </ul>
-        </article>
-        <article class="plan">
-          <h3>Gym</h3>
-          <p class="price"><b>R400</b> / month</p>
-          <ul class="ticks">
-            <li>Members, classes and staff</li>
-            <li>Memberships in one place</li>
-            <li>Your trainers and members on the same app</li>
-          </ul>
-        </article>
-      </div>
-      <p class="fine" style="margin-top:20px">Subscriptions are paid through Google Play and can be cancelled there at any time.</p>
-    </div>
-  </section>
-
-  <section class="block" id="download">
-    <div class="wrap">
-      <div class="download">
+      <div class="download reveal">
+        <img src="img/gym/hero-team-small.webp" alt="" loading="lazy">
         <p class="eyebrow">Download</p>
-        <h2 style="margin-top:12px">Get TrainSphere for Android</h2>
-        <p class="lead">The app is on its way to Google Play. Until then, install it straight from here. It is the same app, signed by us.</p>
+        <h2>Get TrainSphere for <em>Android.</em></h2>
+        <p class="lead">TrainSphere is on its way to Google Play. Until then, install it straight from here. It is the same app, signed by us.</p>
         <div class="cta">
-          <a class="btn big" id="apk-link" href="https://github.com/ryankukkukpt-web/trainsphere-app/releases/latest/download/TrainSphere.apk">
+          <a class="btn big" href="https://github.com/ryankukkukpt-web/trainsphere-app/releases/latest/download/TrainSphere.apk">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
             Download the APK
           </a>
         </div>
-        <p class="fine">Android 7.0 or newer. About 175 MB, so use Wi-Fi. <a href="https://github.com/ryankukkukpt-web/trainsphere-app/releases">All versions</a></p>
+        <p class="fine">Android 7.0 or newer. A large download, so use Wi-Fi.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="block" id="install" style="padding-top:0">
-    <div class="wrap">
-      <p class="eyebrow">Install</p>
-      <h2 style="margin-top:12px">Installing takes a minute.</h2>
-      <ol class="steps">
+      <ol class="steps" style="margin-top:20px" aria-label="How to install">
         <li><b>Download</b><span>Tap Download the APK on your Android phone.</span></li>
         <li><b>Open it</b><span>Open the file from your notifications or your Downloads folder.</span></li>
         <li><b>Allow the install</b><span>If Android asks, allow installs from your browser for this one app.</span></li>
-        <li><b>Sign up</b><span>Open TrainSphere and create your account as a client or a trainer.</span></li>
+        <li><b>Open TrainSphere</b><span>Find it on your home screen and register below.</span></li>
       </ol>
     </div>
   </section>
 
-  <section class="block" style="padding-top:0">
-    <div class="wrap" style="max-width:820px">
-      <h2>Questions</h2>
+  <section class="block" id="register" style="padding-top:24px">
+    <div class="wrap feature flip">
+      <div class="copy reveal">
+        <p class="eyebrow">Register</p>
+        <h2>Create your account in a <em>minute.</em></h2>
+        <ol class="steps single">
+          <li><b>Choose your account</b><span>Open the app and pick I'm a Client, I'm a Trainer, I run a Gym or I run a Studio.</span></li>
+          <li><b>Fill in your details</b><span>Your first and last name, email and a password of 8 or more characters. Phone, country and city are optional.</span></li>
+          <li><b>Tap Create account</b><span>You're in. Clients build a plan or find a trainer; trainers set up their listing and start a 14-day free trial.</span></li>
+        </ol>
+        <p class="fine">New trainers are checked before they appear in Find a Trainer, so clients can trust who they find. Already registered? Tap Log in.</p>
+      </div>
+      <div class="shot reveal">
+        <div class="photo"><img src="img/gym/hero-team-small.webp" alt="TrainSphere athletes in the gym" loading="lazy" width="800" height="533" style="object-position:20% 30%"></div>
+        <div class="phone"><img src="img/screen-trainer-today.webp" alt="A trainer's Today screen after registering" loading="lazy" width="540" height="1170"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="pricing" style="padding-top:24px">
+    <div class="wrap">
+      <div class="head split reveal">
+        <div>
+          <p class="eyebrow">Pricing</p>
+          <h2 style="margin-top:14px">Simple. <em>Monthly.</em></h2>
+        </div>
+        <p class="lead">Prices in South African rand; outside South Africa the app shows your price in your own currency. Paid through Google Play, cancel any time.</p>
+      </div>
+      <div class="plans">
+        <article class="plan pick"><h3>Client</h3><p class="price"><b>R100</b>/ month</p><p class="fine">Your plan, workouts, food, recipes, progress and your trainer.</p></article>
+        <article class="plan"><h3>Trainer</h3><p class="price"><b>R200</b>/ month</p><p class="fine">Clients, workouts and messaging. 14-day free trial.</p></article>
+        <article class="plan"><h3>Studio</h3><p class="price"><b>R300</b>/ month</p><p class="fine">Memberships, classes, bookings and waitlists.</p></article>
+        <article class="plan"><h3>Gym</h3><p class="price"><b>R400</b>/ month</p><p class="fine">Members, classes, staff and your trainers.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq" style="padding-top:0">
+    <div class="wrap" style="max-width:860px">
+      <p class="eyebrow">Questions</p>
       <div class="faq">
         <details>
-          <summary>Is TrainSphere free?</summary>
-          <p>TrainSphere is free to download. Plans cost R100 a month for clients, R200 for trainers, R300 for studios and R400 for gyms; see <a href="#pricing">Pricing</a>. Trainers start with a 14-day free trial.</p>
-        </details>
-        <details>
-          <summary>Why install the APK instead of using Google Play?</summary>
-          <p>We are finishing the Google Play listing. The APK on this page is the same app, so you can start now. When TrainSphere is on Play we will link to it here.</p>
-        </details>
-        <details>
           <summary>Is it safe to install an APK?</summary>
-          <p>Only install apps from a source you trust. This file comes from the TrainSphere team's own release page. Android only asks for permission to install it; you can switch that permission off again afterwards.</p>
+          <p>Only install apps from a source you trust. This file comes from the TrainSphere team's own release page. Android asks for permission to install it, and you can switch that permission off again afterwards.</p>
+        </details>
+        <details>
+          <summary>When will it be on Google Play?</summary>
+          <p>We are finishing the Google Play listing. When TrainSphere is on Play, we will link to it here.</p>
         </details>
         <details>
           <summary>Does it work without a connection?</summary>
-          <p>Yes. Workouts, the exercise library, recipes and food logging all work offline. When you are online, your account syncs so your trainer sees your progress.</p>
+          <p>Yes. Workouts, the exercise library, recipes and food logging work offline. When you are online, your account syncs so your trainer sees your progress.</p>
         </details>
         <details>
           <summary>What happens to my data?</summary>
-          <p>Your data is used to run the app for you and your trainer, never sold, and you can delete your account from inside the app. The <a href="privacy.html">privacy policy</a> has the details.</p>
+          <p>Your data is used to run the app for you and your trainer, and is never sold. You can delete your account from inside the app. The <a href="privacy.html">privacy policy</a> has the details.</p>
         </details>
         <details>
           <summary>Is there an iPhone version?</summary>
@@ -278,16 +191,30 @@
 
 <footer>
   <div class="wrap">
-    <a class="brand" href="./"><img src="img/icon-192.png" alt="" width="36" height="36">TRAINSPHERE</a>
-    <nav aria-label="Footer">
-      <a href="privacy.html">Privacy policy</a>
-      <a href="privacy.html#delete">Delete your account</a>
-      <a href="#download">Download</a>
-      <a href="mailto:TrainSphere@engineer.com">TrainSphere@engineer.com</a>
-    </nav>
-    <p>© 2026 TrainSphere. Fitness guidance only; not medical advice.</p>
+    <div>
+      <a class="brand" href="./"><img src="img/icon-192.png" alt="" width="38" height="38"><span>TRAIN<b>SPHERE</b></span></a>
+      <p class="tagline">Train anywhere. Transform everything.</p>
+    </div>
+    <div>
+      <h4>App</h4>
+      <nav aria-label="App">
+        <a href="#download">Download</a>
+        <a href="#register">Register</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <nav aria-label="Help">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="privacy.html#delete">Delete your account</a>
+        <a href="mailto:TrainSphere@engineer.com">TrainSphere@engineer.com</a>
+      </nav>
+    </div>
+    <p class="legal">© 2026 TrainSphere. Fitness guidance only; not medical advice.</p>
   </div>
 </footer>
 
+<script src="site.js" defer></script>
 </body>
 </html>
