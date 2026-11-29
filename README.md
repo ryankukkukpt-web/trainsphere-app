@@ -7,6 +7,17 @@ The public website for the TrainSphere app, served by GitHub Pages from the
   pricing and questions.
 - `privacy.html`: the privacy policy (also the URL to give Google Play).
 - `404.html`: shown for any missing page.
+- `register.html`, `login.html`, `account.html`: create an account, log in,
+  edit the profile and, for trainers, send the five verification documents.
+  They run on `js/account.js`, which talks to the TrainSphere server (the
+  same Supabase server and public key as the app) through supabase-js from
+  jsDelivr, pinned to 2.45.4 with an integrity hash. **The server address is
+  `SERVER_URL` at the top of `js/account.js`**; change it there if the server
+  moves. Documents go to the private `trainer-documents` bucket under the
+  trainer's own folder and get a row in `trainer_documents` (migration 001),
+  which the admin review on the server reads. Nothing secret is in the site:
+  the public key ships in every APK too, and row-level security decides what
+  each account may read and write.
 - `style.css`: colours and type follow `lib/theme/app_theme.dart` in the app.
 - `site.js`: only fades sections in as they scroll; the site works without it.
 - `img/`: screenshots, exercise cards and recipe photos, all WebP.

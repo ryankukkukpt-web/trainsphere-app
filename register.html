@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create your account · TrainSphere</title>
+  <meta name="description" content="Create your TrainSphere account as a client, trainer, gym or studio. Trainers send their documents for approval here.">
+  <meta name="theme-color" content="#0b0d0c">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,600..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="register">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon-192.png" alt="" width="38" height="38"><span>TRAIN<b>SPHERE</b></span></a>
+    <nav class="nav" aria-label="Site">
+      <a href="./#app">The app</a>
+      <a href="./#download">Download</a>
+      <a href="./#pricing">Pricing</a>
+      <a href="register.html" aria-current="page">Register</a>
+    </nav>
+    <a class="btn" href="login.html">Log in</a>
+  </div>
+</header>
+
+<main id="main" class="auth">
+  <div class="auth-photo"><img src="img/gym/hero-team.webp" srcset="img/gym/hero-team-small.webp 800w, img/gym/hero-team.webp 1536w" sizes="(min-width: 900px) 50vw, 100vw" alt="" width="1536" height="1024"></div>
+  <div class="auth-main">
+    <div>
+      <p class="eyebrow">Register</p>
+      <h1>Create your <em>account.</em></h1>
+      <p class="lead">One account for the website and the app. Register here, then log in on your phone with the same email and password.</p>
+      <p class="notice" data-signed-in hidden style="margin-top:20px">You are already logged in. <a href="account.html">Go to your account</a>.</p>
+
+      <form class="form" id="register-form" novalidate>
+        <fieldset>
+          <legend>I am</legend>
+          <div class="choice">
+            <label><input type="radio" name="role" value="client" checked><b>A client</b><small>I want a plan, workouts, food tracking or a trainer.</small></label>
+            <label><input type="radio" name="role" value="trainer"><b>A personal trainer</b><small>I coach clients. Send your documents for approval next.</small></label>
+            <label><input type="radio" name="role" value="gym"><b>A gym</b><small>I run a gym with members, classes and staff.</small></label>
+            <label><input type="radio" name="role" value="studio"><b>A studio</b><small>I run a studio with classes and bookings.</small></label>
+          </div>
+        </fieldset>
+        <div class="row">
+          <label><span>First name</span><input type="text" name="first_name" autocomplete="given-name" required maxlength="60"></label>
+          <label><span>Last name</span><input type="text" name="last_name" autocomplete="family-name" required maxlength="60"></label>
+        </div>
+        <label><span>Email</span><input type="email" name="email" autocomplete="email" required maxlength="200" inputmode="email"></label>
+        <div class="row">
+          <label><span>Password</span><input type="password" name="password" autocomplete="new-password" required minlength="8" maxlength="72"><small>8 characters or more.</small></label>
+          <label><span>Password again</span><input type="password" name="password2" autocomplete="new-password" required minlength="8" maxlength="72"></label>
+        </div>
+        <label><span>Phone (optional)</span><input type="tel" name="phone" autocomplete="tel" maxlength="30"></label>
+        <div class="row">
+          <label><span>Country (optional)</span><input type="text" name="country" autocomplete="country-name" maxlength="60" value="South Africa"></label>
+          <label><span>City (optional)</span><input type="text" name="city" autocomplete="address-level2" maxlength="60"></label>
+        </div>
+        <label class="check"><input type="checkbox" name="terms" required><span>I have read the <a href="privacy.html" target="_blank">privacy policy</a> and I am 16 or older.</span></label>
+        <p class="notice" data-message hidden role="alert"></p>
+        <button class="btn big" type="submit">Create account</button>
+      </form>
+      <p class="switch">Already registered? <a href="login.html">Log in</a></p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="legal">© 2026 TrainSphere · <a href="privacy.html">Privacy policy</a> · <a href="mailto:TrainSphere@engineer.com">TrainSphere@engineer.com</a></p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script>
+<script src="js/account.js"></script>
+</body>
+</html>

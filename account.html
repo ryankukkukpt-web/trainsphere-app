@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your account · TrainSphere</title>
+  <meta name="theme-color" content="#0b0d0c">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,600..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="account">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon-192.png" alt="" width="38" height="38"><span>TRAIN<b>SPHERE</b></span></a>
+    <nav class="nav" aria-label="Site">
+      <a href="./#app">The app</a>
+      <a href="./#download">Download</a>
+      <a href="./#pricing">Pricing</a>
+      <a href="account.html" aria-current="page">Your account</a>
+    </nav>
+    <button class="btn ghost" type="button" data-sign-out>Log out</button>
+  </div>
+</header>
+
+<main id="main" class="acct">
+  <div class="wrap">
+    <p class="loading" data-loading>Loading your account…</p>
+    <p class="notice" data-message hidden role="status"></p>
+
+    <div data-account hidden>
+      <div>
+        <p class="eyebrow">Your account</p>
+        <h1 data-hello>Hi.</h1>
+        <p class="facts"><span><b data-role></b> account</span><span data-email></span><span>Since <span data-since></span></span></p>
+      </div>
+
+      <section class="card" data-trainer hidden aria-labelledby="docs-title">
+        <div class="card-head">
+          <h2 id="docs-title">Your documents</h2>
+          <span class="status" data-verification></span>
+        </div>
+        <p>We check every trainer before they appear in Find a Trainer. Send all five, and we let you know once they are checked. <span data-docs-count></span>.</p>
+        <ul class="docs" data-docs></ul>
+        <p class="fine" style="margin-top:16px">Files are stored privately on the TrainSphere server. Only you and the TrainSphere team can open them. A document that is being checked cannot be changed; if you sent the wrong one, email us.</p>
+      </section>
+
+      <section class="card" aria-labelledby="profile-title">
+        <h2 id="profile-title">Your profile</h2>
+        <p>What your trainer, clients or members see.</p>
+        <form class="form" id="profile-form" novalidate>
+          <div class="row">
+            <label><span>First name</span><input type="text" name="first_name" autocomplete="given-name" required maxlength="60"></label>
+            <label><span>Last name</span><input type="text" name="last_name" autocomplete="family-name" required maxlength="60"></label>
+          </div>
+          <label><span>Phone</span><input type="tel" name="phone" autocomplete="tel" maxlength="30"></label>
+          <div class="row">
+            <label><span>Country</span><input type="text" name="country" autocomplete="country-name" maxlength="60"></label>
+            <label><span>City</span><input type="text" name="city" autocomplete="address-level2" maxlength="60"></label>
+          </div>
+          <div class="trainer-fields" data-trainer hidden id="trainer-form">
+            <label><span>About you</span><textarea name="bio" maxlength="1000" placeholder="How you train people, and who you work with best."></textarea></label>
+            <label class="short"><span>Years of experience</span><input type="text" name="years_experience" inputmode="numeric" pattern="[0-9]{0,2}" maxlength="2"></label>
+          </div>
+          <p class="notice" data-profile-message hidden role="status"></p>
+          <button class="btn" type="submit">Save changes</button>
+        </form>
+      </section>
+
+      <section class="card" aria-labelledby="app-title">
+        <h2 id="app-title">Get the app</h2>
+        <p>Log in on your Android phone with the same email and password. Your plan, workouts and messages live there.</p>
+        <div class="cta" style="margin-top:20px">
+          <a class="btn" href="https://github.com/ryankukkukpt-web/trainsphere-app/releases/latest/download/TrainSphere.apk">Download the APK</a>
+          <a class="btn ghost" href="privacy.html#delete">Delete my account</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="legal">© 2026 TrainSphere · <a href="privacy.html">Privacy policy</a> · <a href="mailto:TrainSphere@engineer.com">TrainSphere@engineer.com</a></p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script>
+<script src="js/account.js"></script>
+</body>
+</html>
