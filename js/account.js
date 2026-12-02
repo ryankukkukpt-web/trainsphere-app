@@ -5,8 +5,8 @@
   'use strict';
 
   // The one place the server address lives. Change it here if the server moves.
-  var SERVER_URL = 'https://api.dtechautotune.tech';
-  var PUBLIC_KEY = 'sb_publishable_qGOj8XS1sBV2IsF289Xu4r_1imgA_m7';
+  var SERVER_URL = 'https://api.trainsphere.net';
+  var PUBLIC_KEY = 'sb_publishable_RRSi0OExnbGh0xCqS0OIbL_WqsXVCTg';
   var DOC_BUCKET = 'trainer-documents';
   var MAX_FILE_MB = 10;
   var FILE_TYPES = { 'application/pdf': 'pdf', 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp' };
