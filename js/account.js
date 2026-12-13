@@ -98,10 +98,16 @@
     db.auth.getSession().then(function (r) {
       if (r.data && r.data.session) $('[data-signed-in]').hidden = false;
     });
+    window.TSPlaces.setup(form, { country: 'South Africa' }).catch(function () {
+      show(box, 'error', 'The country list could not load. Check your connection and refresh.');
+    });
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       show(box, '', '');
+      var place = window.TSPlaces.values(form);
+      var detailsProblem = window.TSPlaces.problem(value(form, 'phone'), place.country, place.city, value(form, 'address'));
+      if (detailsProblem) return show(box, 'error', detailsProblem);
       if (!form.reportValidity()) return;
       var password = form.elements.password.value;
       if (password.length < 8) return show(box, 'error', 'Use a password of at least 8 characters.');
@@ -120,8 +126,9 @@
             first_name: value(form, 'first_name'),
             last_name: value(form, 'last_name'),
             phone: value(form, 'phone'),
-            country: value(form, 'country'),
-            city: value(form, 'city')
+            country: place.country,
+            city: place.city,
+            address: value(form, 'address')
           }
         }
       }).then(function (r) {
@@ -130,7 +137,11 @@
         if (r.data.user && r.data.user.identities && r.data.user.identities.length === 0)
           throw new Error('User already registered');
         if (r.data.session) {
-          location.href = 'account.html?welcome=1';
+          // The address column comes with migration 026; before that this
+          // fails quietly and the app asks for the address at first log in.
+          return db.from('users').update({ address: value(form, 'address') }).eq('id', r.data.user.id)
+            .then(function () {}, function () {})
+            .then(function () { location.href = 'account.html?welcome=1'; });
         } else {
           form.hidden = true;
           show(box, 'ok', 'Nearly there. We sent a link to ' + value(form, 'email') +
@@ -214,13 +225,22 @@
 
   function fillProfileForm(p) {
     var form = $('#profile-form');
-    ['first_name', 'last_name', 'phone', 'country', 'city'].forEach(function (k) {
+    ['first_name', 'last_name', 'phone', 'address'].forEach(function (k) {
       if (form.elements[k]) form.elements[k].value = p[k] || '';
+    });
+    // Before migration 026 the server has no address column; the field is
+    // then shown but not saved here (the app keeps it on the phone).
+    var serverHasAddress = Object.prototype.hasOwnProperty.call(p, 'address');
+    window.TSPlaces.setup(form, { country: p.country || 'South Africa', city: p.city || '' }).catch(function () {
+      show($('[data-profile-message]'), 'error', 'The country list could not load. Check your connection and refresh.');
     });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var box = $('[data-profile-message]');
       show(box, '', '');
+      var place = window.TSPlaces.values(form);
+      var detailsProblem = window.TSPlaces.problem(value(form, 'phone'), place.country, place.city, value(form, 'address'));
+      if (detailsProblem) return show(box, 'error', detailsProblem);
       if (!form.reportValidity()) return;
       var button = form.querySelector('button[type=submit]');
       busy(button, true, 'Saving…');
@@ -228,9 +248,10 @@
         first_name: value(form, 'first_name'),
         last_name: value(form, 'last_name'),
         phone: value(form, 'phone'),
-        country: value(form, 'country') || null,
-        city: value(form, 'city') || null
+        country: place.country,
+        city: place.city
       };
+      if (serverHasAddress) change.address = value(form, 'address');
       var jobs = [db.from('users').update(change).eq('id', p.id)];
       var trainer = $('#trainer-form');
       if (p.role === 'trainer' && trainer) {
