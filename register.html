@@ -57,11 +57,13 @@
           <label><span>Password</span><input type="password" name="password" autocomplete="new-password" required minlength="8" maxlength="72"><small>8 characters or more.</small></label>
           <label><span>Password again</span><input type="password" name="password2" autocomplete="new-password" required minlength="8" maxlength="72"></label>
         </div>
-        <label><span>Phone (optional)</span><input type="tel" name="phone" autocomplete="tel" maxlength="30"></label>
+        <label><span>Phone</span><input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>
         <div class="row">
-          <label><span>Country (optional)</span><input type="text" name="country" autocomplete="country-name" maxlength="60" value="South Africa"></label>
-          <label><span>City (optional)</span><input type="text" name="city" autocomplete="address-level2" maxlength="60"></label>
+          <label><span>Country</span><select name="country" autocomplete="country-name" required><option value="">Loading…</option></select></label>
+          <label><span>City or town</span><select name="city" required disabled><option value="">Choose your country first</option></select></label>
         </div>
+        <label data-city-other hidden><span>Your town</span><input type="text" name="city_other" autocomplete="address-level2" maxlength="60"></label>
+        <label><span>Street address</span><input type="text" name="address" autocomplete="street-address" maxlength="200" required placeholder="Number, street and suburb"></label>
         <label class="check"><input type="checkbox" name="terms" required><span>I have read the <a href="privacy.html" target="_blank">privacy policy</a> and I am 16 or older.</span></label>
         <p class="notice" data-message hidden role="alert"></p>
         <button class="btn big" type="submit">Create account</button>
@@ -78,6 +80,7 @@
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script>
+<script src="js/places.js"></script>
 <script src="js/account.js"></script>
 </body>
 </html>
